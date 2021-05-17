@@ -12,3 +12,12 @@ Take a better look at [who we are](https://www.youtube.com/watch?v=o6R4rCjr2kQ).
 * We like to learn and **deliver good quality products** and for that we think that **continuous delivery**, * clean code and * DevOps mindset is the best way to do it ⚙
 * **English is the official language of the company**, we have mates from other countries inside our teams sometimes or we call to synchronize with other teams located in Krakow or Munich. * Being able to communicate fluently in English is a must 📢
 
+# Join the Zoofamily!
+Want to be a part of something bigger and at the same time have your impact on how things are done? So maybe it’s time to take the bull by the horns and grab the opportunity
+
+**What should your application include?** It's pretty easy, just send us your CV written in English. We also appreciate some extra details, like a cover letter, your salary expectations or your notice period, but a CV should at least get you started in the process!
+
+What are you waiting for? [Join us!](https://jobs.zooplus.es/#section-62794)
+
+# Our offers
+## Fullstack Developer - NodeJS 😸
