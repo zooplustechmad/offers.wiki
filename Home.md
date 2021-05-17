@@ -20,4 +20,4 @@ Want to be a part of something bigger and at the same time have your impact on h
 What are you waiting for? [Join us!](https://jobs.zooplus.es/#section-62794)
 
 # Our offers
-## Fullstack Developer - NodeJS 😸
+## [Fullstack Developer NodeJS 😸](https://jobs.zooplus.es/o/full-stack-developer-nodejs)
